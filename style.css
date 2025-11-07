@@ -1,0 +1,1143 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a{
+    text-decoration: none;
+}
+
+ul{
+    list-style-type: none;
+}
+           /* Header */
+header{
+    background-image: url(images/home_bg.jpeg);
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+    position: relative;
+}
+header .nav {
+    display: flex;
+    justify-content: space-between;
+}
+header .nav .logo{
+    width: 80px;
+    margin:0 40px;
+    padding: 5px 5px;
+}
+
+header .nav .logo img {
+    width: 100%;
+}
+
+header .nav .links ul{
+    display: flex;
+    margin: 10px 20px;
+}
+
+header .nav .links ul li {
+    margin: 5px 20px;
+    padding: 5px 10px;
+}
+
+header .nav .links ul li a{
+    color: white;
+}
+
+header .nav .links ul li a:hover{
+    text-decoration: underline orange;
+   
+}
+
+header .contant{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+     height: 70%;
+    
+}
+
+header .contant h1{
+    padding: 15px 0;
+    margin: 15px 0;
+    color: white;
+    font-size: 40px;
+    font-weight: 600;
+}
+
+header .contant h1 span{
+    color: orange;
+}
+
+
+header .contant p {
+    padding-bottom: 20px;
+    color: white;
+}
+
+
+header .contant a{
+    border: 1px solid white;
+    border-radius:5px;
+    color: white;
+}
+
+header .contant a:hover{
+    background-color: orange;
+}
+
+header::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color:rgba(0, 0, 0, 0.6);
+    width: 100%;
+    height: 100vh;
+    
+}
+
+header *{
+    z-index: 10;
+}
+
+
+
+/* 
+         Abuot section */
+
+#About{
+    height: 100vh;
+}
+
+#About .one{
+    display: flex;
+    justify-content: space-between;
+    align-items:flex-start;
+      font-size: 20px;
+      gap: 20px;
+}
+
+#About h2{
+    text-align: center;
+    font-size: 40px;
+    margin: 40px 0;
+    padding: 20px 0;
+}
+
+#About p{
+    text-align: center;
+    font-size: 10px;
+    margin-bottom: 10px 0;
+    padding-bottom: 10px 0;
+    color: grey;
+}
+
+#About .one .text p{
+  font-size: 20px;
+  line-height: 1;
+  word-spacing: 2px;
+  letter-spacing: 1px;
+  margin: 40px 10px;
+  
+}
+
+#About .one .text a{
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    margin:40px 10px;
+    padding: 20px 10px;
+}
+
+
+#About .one .img {
+    width: 2000px;
+
+}
+
+
+#About .one .img img {
+    width: 100%;
+}
+
+#About .one .text{
+    margin: 10px 20px;
+    padding-right: 20px;
+}
+
+ 
+#menu2 .two{
+    background-color: rgba(0, 0, 0, 0.904);
+    color: white;
+    height: 100vh;
+}
+#menu2 .two p{
+    font-size: 20px;
+}
+.text2 h3 {
+    font-size: 40px;
+    color: rgb(160, 108, 12);
+    text-align: center;
+    margin: 30px 0;
+    padding: 20px 0;
+}
+
+.text2 p{
+    font-size: 20px;
+    color: white;
+    text-align: center;
+    margin: 20px 0;
+    padding-bottom: 20px ;
+}
+.imgs{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#menu2 .two .imgs .img1{
+    text-align: center;
+}
+
+#menu2 .two .imgs .img2{
+    text-align: center;
+}
+
+#menu2 .two .imgs .img3{
+    text-align: center;
+}
+#menu2 .two .imgs .img1 h2{
+    font-size: 30px;
+    text-align: center;
+    color: white;
+    margin: 20px 0;
+    padding: 10px 0;
+}
+
+#menu2 .two .imgs .img2 h2{
+    font-size: 30px;
+    text-align: center;
+    color: white;
+    margin: 20px 0;
+    padding: 10px 0;
+}
+
+
+#menu2 .two .imgs .img3 p{
+    font-size: 20px;
+    text-align: center;
+    color: white(255, 255, 255);
+    margin: 20px 0;
+    padding: 10px 0;
+}
+
+#menu2 .two .imgs .img1 h3{
+font-size: 25px;
+text-align: center;
+color: rgb(196, 132, 15);
+margin: 20px 0;
+padding: 10px 0;
+}
+
+#menu2 .two .imgs .img2 h3{
+font-size: 25px;
+text-align: center;
+color: rgb(196, 132, 15);
+margin: 20px 0;
+padding: 10px 0;
+}
+
+#menu2 .two .imgs .img3 h3{
+font-size: 25px;
+text-align: center;
+color: rgb(196, 132, 15);
+margin: 20px 0;
+padding: 10px 0;
+}
+
+#menu2 .two .imgs .img1 h3 span{
+    font-size:25;
+    color: white;
+    margin: 0 20px;
+    text-decoration: line-through;
+}
+
+#menu2 .two .imgs .img2 h3 span{
+    font-size:25;
+    color: white;
+    margin: 0 20px;
+    text-decoration: line-through;
+}
+
+#menu2 .two .imgs .img3 h3 span{
+    font-size:25;
+    color: white;
+    margin: 0 20px;
+    text-decoration: line-through;
+}
+
+          
+                     /*   menu section */              
+
+#Menu .head h1 {
+    text-align: center;
+    font-size: 40px;
+    margin: 30px 0;
+
+}
+
+#Menu .head p{
+    font-size: 20px;
+    color: gray;
+    margin: 20px 0;
+    text-align: center;
+}
+
+#Menu .foods {
+    display: flex;
+    justify-content: space-between;
+    align-items:flex-start;
+}
+
+#Menu .foods .food1{
+    display: flex;
+    width: 80%;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 10px;
+    padding: 15px 10px;
+}
+
+#Menu .foods .food1 .text-food h3{
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  color: rgb(196, 132, 13);
+}
+
+
+#Menu .foods .food1 .text-food .line{
+    border-top: 2px dashed black;
+}
+
+
+#Menu .foods .img-foot{
+    width: 150px;
+   
+}
+
+#Menu .foods .img-foot img{
+    width: 100%;
+}
+
+#Menu .foods .food2{
+    display: flex;
+    width: 80%;
+    justify-content: space-between;
+    align-items: center;
+        margin: 10px 10px;
+    padding: 15px 10px;
+}
+
+#Menu .foods .food2 .text-food h3{
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  color: rgb(196, 132, 13);
+}
+
+#Menu .foods .food2 .text-food .line{
+    border-top: 2px dashed black;
+}
+
+#Menu .foods .food3{
+    display: flex;
+    width: 80%;
+    justify-content: space-between;
+    align-items: center;
+        margin: 10px 10px;
+    padding: 15px 10px;
+}
+
+#Menu .foods .food3 .text-food h3{
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  color: rgb(196, 132, 13);
+}
+
+#Menu .foods .food3 .text-food .line{
+    border-top: 2px dashed black;
+}
+
+#Menu .foods .food4{
+    display: flex;
+    width: 80%;
+    justify-content: space-between;
+    align-items: center;
+        margin: 10px 10px;
+    padding: 15px 10px;
+}
+
+
+#Menu .foods .food4 .text-food h3{
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  color: rgb(196, 132, 13);
+}
+
+#Menu .foods .food4 .text-food .line{
+    border-top: 2px dashed black;
+}
+
+
+#Menu .foods .food5{
+    display: flex;
+    width: 80%;
+    justify-content: space-between;
+    align-items: center;
+        margin: 10px 10px;
+    padding: 15px 10px;
+}
+
+#Menu .foods .food5 .text-food h3{
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  color: rgb(196, 132, 13);
+}
+
+#Menu .foods .food5 .text-food .line{
+    border-top: 2px dashed black;
+}
+
+#Menu .foods .food6{
+    display: flex;
+    width: 80%;
+    justify-content: space-between;
+    align-items: center;
+        margin: 10px 10px;
+    padding: 15px 10px;
+}
+
+
+#Menu .foods .food6 .text-food h3{
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  color: rgb(196, 132, 13);
+}
+
+
+#Menu .foods .food6 .text-food .line{
+    border-top: 2px dashed black;
+}
+
+
+#Menu .foods .food7{
+    display: flex;
+    width: 80%;
+    justify-content: space-between;
+    align-items: center;
+        margin: 10px 10px;
+    padding: 15px 10px;
+
+}
+
+#Menu .foods .food7 .img-foot img{
+    border-radius: 50%;
+}
+
+#Menu .foods .food7 .text-food h3{
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  color: rgb(196, 132, 13);
+}
+
+#Menu .foods .food7 .text-food .line{
+    border-top: 2px dashed black;
+}
+
+#Menu .foods .food8{
+    display: flex;
+    width: 80%;
+    justify-content: space-between;
+    align-items: center;
+        margin: 10px 10px;
+    padding: 15px 10px;
+
+}
+
+#Menu .foods .food8 .img-foot img{
+    border-radius: 50%;
+}
+
+#Menu .foods .food8 .text-food h3{
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  color: rgb(196, 132, 13);
+}
+
+
+#Menu .foods .food8 .text-food .line{
+    border-top: 2px dashed black;
+}
+
+#Menu .foods .food9{
+    display: flex;
+    width: 80%;
+    justify-content: space-between;
+    align-items: center;
+        margin: 10px 10px;
+    padding: 15px 10px;
+
+}
+
+#Menu .foods .food9 .img-foot img{
+    border-radius: 50%;
+}
+
+#Menu .foods .food9 .text-food h3{
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  color: rgb(196, 132, 13);
+}
+
+#Menu .foods .food9 .text-food .line{
+    border-top: 2px dashed black;
+}
+
+#Menu .foods .food10{
+    display: flex;
+    width: 80%;
+    justify-content: space-between;
+    align-items: center;
+        margin: 10px 10px;
+    padding: 15px 10px;
+
+}
+
+#Menu .foods .food10 .img-foot img{
+    border-radius: 50%;
+}
+
+#Menu .foods .food10 .text-food h3{
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  color: rgb(196, 132, 13);
+}
+
+#Menu .foods .food10 .text-food .line{
+    border-top: 2px dashed black;
+}
+
+#Menu .foods .food11{
+    display: flex;
+    width: 80%;
+    justify-content: space-between;
+    align-items: center;
+        margin: 10px 10px;
+    padding: 15px 10px;
+
+}
+
+#Menu .foods .food11 .img-foot img{
+    border-radius: 50%;
+}
+
+#Menu .foods .food11 .text-food h3{
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  color: rgb(196, 132, 13);
+}
+
+#Menu .foods .food11 .text-food .line{
+    border-top: 2px dashed black;
+}
+
+#Menu .foods .food12{
+    display: flex;
+    width: 80%;
+    justify-content: space-between;
+    align-items: center;
+        margin: 10px 10px;
+    padding: 15px 10px;
+
+}
+
+#Menu .foods .food12 .img-foot img{
+    border-radius: 50%;
+}
+
+#Menu .foods .food12 .text-food h3{
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  color: rgb(196, 132, 13);
+}
+
+#Menu .foods .food12 .text-food .line{
+    border-top: 2px dashed black;
+}
+
+#Menu .link2 a{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    background-color: rgb(175, 118, 11);
+    padding: 10px 20px;
+    margin:60px auto;
+    width: 20%;
+    display: block;
+    border-radius: 10px;
+    color: white;
+}
+
+.footer{
+    width: 100%;
+    height: 200px;
+}
+
+.footer img{
+    width: 100%;
+    height: 100%;
+}
+
+.footer{
+    background-image: url(images/daytime_bg.jpeg);
+}
+
+.footer .logo-f{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.footer .logo-f .img-f1{
+    width: 100px;
+}
+
+.footer .logo-f .img-f1 img{
+    width: 100%;
+}
+
+.footer .logo-f .img-f2{
+    width: 100px;
+}
+
+.footer .logo-f .img-f2 img{
+    width: 100%;
+}
+
+.footer .logo-f .img-f3{
+    width: 100px;
+}
+
+.footer .logo-f .img-f3 img{
+    width: 100%;
+}
+
+.footer .logo-f .img-f4{
+    width: 100px;
+}
+
+.footer .logo-f .img-f4 img{
+    width: 100%;
+}
+
+.footer .logo-f .text-f1 h1{
+    color: white;
+    font-size: 30px;
+    text-align: center;
+    margin-top:20px ;
+    margin-bottom: 10px;
+}
+
+.footer .logo-f .text-f1 p{
+    color: white;
+}
+
+.footer .logo-f .text-f2 h1{
+    color: white;
+    font-size: 30px;
+    text-align: center;
+    margin-top:20px ;
+    margin-bottom: 10px;
+}
+
+.footer .logo-f .text-f2 p{
+    color: white;
+}
+
+
+.footer .logo-f .text-f3 h1{
+    color: white;
+    font-size: 30px;
+    text-align: center;
+    margin-top:20px ;
+    margin-bottom: 10px;
+}
+
+.footer .logo-f .text-f3 p{
+    color: white;
+}
+
+
+.footer .logo-f .text-f4 h1{
+    color: white;
+    font-size: 30px;
+    text-align: center;
+    margin-top:20px ;
+    margin-bottom: 10px;
+}
+
+.footer .logo-f .text-f4 p{
+    color: white;
+}
+
+
+
+
+      /* Gallery section */
+
+#Gallery{
+    background-color: rgba(0, 0, 0, 0.897);
+    height: 100vh;
+}
+
+#Gallery h1{
+    text-align: center;
+    color: white;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+#Gallery .png{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 150px 0;
+}
+
+#Gallery .png .png1{
+    width: 25%;
+    height: 200px;
+}
+
+#Gallery .png .png1 img{
+    width: 100%;
+    height: 100%;
+    background-color: 10px;
+}
+
+#Gallery .png .png2{
+    width: 25%;
+    height: 200px;
+}
+
+#Gallery .png .png2 img{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+#Gallery .png .png3{
+    width: 25%;
+    height: 200px;
+}
+
+#Gallery .png .png3 img{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+#Gallery .png .png4{
+    width: 25%;
+    height: 200px;
+}
+
+#Gallery .png .png4 img{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+#Gallery .png .png5{
+    width: 25%;
+    height: 200px;
+}
+
+#Gallery .png .png5 img{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+#Gallery .png .png6{
+    width: 25%;
+    height: 200px;
+}
+
+#Gallery .png .png6 img{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+               /* cotact section */
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.social-icons a {
+  background-color: #2b2b40; 
+  color: white;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+
+
+#contact{
+  background-color: #faf9f6;
+  padding: 60px 10%;
+  
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  margin: 5px 30px;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.contact-info {
+  flex: 1;
+  min-width: 250px;
+}
+
+.contact-info h2 {
+  color: #1e1e2f;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.contact-info p {
+  color: #7c7c7c;
+  font-size: 15px;
+  margin: 8px 0;
+}
+
+.contact-info i {
+  color: #f6b93b;
+  margin-right: 8px;
+}
+
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.social-icons a {
+  background-color: #2b2b40;
+  color: white;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  background-color: #06a563;
+}
+
+
+.contact-form {
+  flex: 1;
+  min-width: 300px;
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form textarea {
+  padding: 12px 15px;
+  border: none;
+  outline: none;
+  background-color: #f0efec;
+  font-size: 15px;
+  border-radius: 3px;
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.contact-form button {
+  background-color: #f6b93b;
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  padding: 12px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background-color: #2b2b40;
+  color: #fff;
+}
+
+
+.end{
+    font-size: 10px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.822);
+    text-align: center;
+}
+
+
+@media (max-width: 1024px) {
+ 
+    section, footer {
+        padding: 40px 3%; 
+    }
+
+    header .nav {
+        padding: 10px 20px;
+        flex-wrap: wrap;
+    }
+    header .nav .links ul{
+        gap: 15px;
+        display: flex;
+    }
+    header .contant h1 {
+        font-size: 2.5rem; 
+    }
+
+    #About .one {
+        flex-direction: column; 
+        gap: 30px;
+        align-items: center;
+    }
+    #About .one .text {
+        width: 90%;
+        text-align: center;
+        padding-right: 0;
+    }
+    #About .one .text p {
+        text-align: justify;
+    }
+    #About .one .img {
+        max-width: 80%;
+    }
+
+    .imgs {
+        flex-wrap: wrap; 
+        gap: 30px;
+        justify-content: center;
+    }
+    #menu2 .two .imgs > div {
+        max-width: 45%;
+    }
+    #menu2 .two {
+        height: auto; 
+    }
+
+    #Menu .foods {
+        flex-direction: column; 
+        align-items: center;
+    }
+    #Menu .foods > div {
+        width: 100%;
+        max-width: 700px;
+    }
+    #Menu .foods [class^="food"] {
+        width: 100%;
+    }
+    #Menu .link2 a {
+        width: 40%;
+    }
+
+    .footer .logo-f {
+        justify-content: space-around;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    #Gallery {
+        height: auto;
+    }
+    #Gallery .png {
+        gap: 15px;
+        margin: 50px 0;
+    }
+    #Gallery .png [class^="png"]{
+        width: 45%;
+        height: 180px;
+    }
+    #Contact .container {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+    .contact-info, .contact-form {
+        width: 100%;
+        max-width: 500px;
+    }
+    .social-icons {
+        justify-content: center;
+    }
+}
+
+
+@media (max-width: 767px) {
+
+    h1, h2, h3 {
+        font-size: 20px !important; 
+    }
+    #About > p, .text2 p {
+        font-size: 1rem !important;
+    }
+
+    header {
+        height: 100vh; 
+    }
+    header .nav {
+        flex-direction: column; 
+        padding: 15px 10px;
+    }
+    header .nav .logo {
+        margin-bottom: 15px;
+    }
+    header .nav .links ul {
+        flex-direction: row; 
+        align-items: center;
+        padding-bottom: 10px;
+        font-size: 10px;
+        
+    }
+    header .contant h1 {
+        font-size: 1.8rem;
+    }
+    header .contant p {
+        font-size: 1rem;
+    }
+    header .contant a {
+        padding: 10px 0;
+    }
+    .imgs {
+        flex-direction: column; 
+        gap: 30px;
+    }
+    #menu2 .two .imgs > div {
+        max-width: 90%;
+        margin: 0 auto;
+    }
+    #Menu .foods [class^="food"]{
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px 0;
+        border-bottom: 1px dashed #ddd;
+    }
+    #Menu .foods .img-foot {
+        width: 70px;
+    }
+    #Menu .foods .text-food {
+        width: 100%;
+        margin-top: 10px;
+        padding: 0 5px;
+    }
+    #Menu .foods .text-food div {
+        display: flex;
+        align-items: center;
+        width: 100%;
+        justify-content: space-between;
+    }
+    #Menu .foods .text-food .line {
+        flex-grow: 1;
+        margin: 0 10px;
+    }
+    #Menu .link2 a {
+        width: 60%;
+        padding: 10px 15px;
+    }
+
+    .footer .logo-f {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+    .footer .logo-f [class^="logo-f"] {
+        flex-direction: row;
+        max-width: 90%;
+    }
+    .footer .logo-f .img-f1, .footer .logo-f .img-f2, .footer .logo-f .img-f3, .footer .logo-f .img-f4 {
+        width: 50px;
+    }
+    .footer .logo-f h1 {
+        font-size: 1.2rem !important;
+    }
+    #Gallery .png {
+        margin: 20px 0;
+    }
+    #Gallery .png [class^="png"]{
+        width: 90%;
+        height: 200px;
+    }
+    
+    .end h1 {
+        font-size: 0.7rem;
+    }
+}
+
+@media (min-width: 1200px) {
+
+    section, footer {
+        padding: 60px 8%; 
+    }
+    header .nav {
+        padding: 10px 80px;
+    }
+    #Menu .foods {
+        gap: 50px;
+    }
+}
